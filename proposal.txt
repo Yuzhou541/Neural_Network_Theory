@@ -1,0 +1,20 @@
+
+
+3. cnn process
+4. data
+     MNIST
+     CIFAR-10 / CIFAR-100
+     ImageNet
+5. experiment
+6. rnn
+7. data
+     Penn Treebank (PTB)
+     WikiText-2
+     IMDB
+     TIMIT
+8. transformer
+9. data
+     WMT'14
+     GLUE Benchmark
+     SQuAD
+     WikiText
